@@ -46,4 +46,4 @@ Without accurate forecasting, businesses either overstock (losing money on stora
 *   `dashboard_screenshot.png` - Dashboard image.
 
 ---
-*Created by [Your Name] - Let's connect on [LinkedIn](your-linkedin-url)!*
+*Created by Nandita Reddy 
